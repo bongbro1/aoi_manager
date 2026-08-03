@@ -395,7 +395,6 @@ FodyWeavers.xsd
 
 # Windows Installer files from build outputs
 *.cab
-*.msi
 *.msix
 *.msm
 *.msp
@@ -472,7 +471,6 @@ $RECYCLE.BIN/
 
 # Windows Installer files
 *.cab
-*.msi
 *.msix
 *.msm
 *.msp
